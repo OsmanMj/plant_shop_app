@@ -1,36 +1,59 @@
-# Plant Shop App
+# Plant Shop App 🪴
 
-**Repository URL:** [https://github.com/OsmanMj/plant_shop_app](https://github.com/OsmanMj/plant_shop_app)
+A modern, beautifully designed Flutter application that functions as a mini-catalog for a plant shop. Built with a nature-inspired aesthetic featuring deep greens, soft whites, and earthy tones, the app allows users to seamlessly discover, view, and add plants to their shopping cart.
 
-## Kısa Açıklama (Short Description)
-Plant Shop App is a modern mobile application built with Flutter. It functions as a mini-catalog for a plant shop, featuring a nature-inspired aesthetic with deep greens, soft whites, and earthy tones. Users can discover plants, search, view detailed care instructions, and manage their shopping cart. 
+## 🌟 Features
 
-## Kullanılan Flutter Sürümü (Flutter Version)
-- **Flutter 3.27.3**
+*   **Product Discovery:** Browse a curated list of plants with an eye-catching promotional banner.
+*   **Live Search:** Dynamically filter plants by name or description.
+*   **Detailed Plant Info:** High-quality images, prices, and comprehensive care instructions.
+*   **Shopping Cart:** Add plants to a cart, view total prices, and checkout seamlessly.
+*   **Global State Management:** Uses the robust `provider` package to manage the cart state globally across all screens.
+*   **Clean UI/UX:** Built following Material 3 guidelines for a premium look and feel.
 
-## Çalıştırma Adımları (How to Run)
+## 📸 Screenshots
 
-1. Projeyi klonlayın (Clone the repository):
-   ```bash
-   git clone https://github.com/OsmanMj/plant_shop_app.git
-   ```
-2. Proje dizinine gidin (Navigate to the project directory):
-   ```bash
-   cd plant_shop_app
-   ```
-3. Gerekli paketleri yükleyin (Install dependencies):
-   ```bash
-   flutter pub get
-   ```
-4. Uygulamayı çalıştırın (Run the app):
-   ```bash
-   flutter run
-   ```
+Here is a glimpse of the Plant Shop app in action!
 
-## Ekran Görüntüleri (Screenshots)
+| Discover Page | Details Page | Cart Page |
+|:---:|:---:|:---:|
+| <img src="screenshots/main_page.jpeg" width="250"> | <img src="screenshots/product_details_page.jpeg" width="250"> | <img src="screenshots/cart_page.jpeg" width="250"> |
 
-<div style="display: flex; flex-direction: row; gap: 10px;">
-  <img src="screenshots/main_page.jpeg" alt="Main Page" width="250"/>
-  <img src="screenshots/product_details_page.jpeg" alt="Product Details Page" width="250"/>
-  <img src="screenshots/cart_page.jpeg" alt="Cart Page" width="250"/>
-</div>
+## 🚀 Getting Started
+
+This project is a great example of implementing e-commerce-like flows, state management, and modern UI design in Flutter.
+
+### Prerequisites
+
+To run this application, you will need:
+*   [Flutter SDK](https://docs.flutter.dev/get-started/install) installed on your machine.
+*   An IDE like Android Studio, VS Code, or IntelliJ.
+
+### Çalıştırma Adımları (Installation)
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/OsmanMj/plant_shop_app.git
+    ```
+2.  **Navigate to the project directory:**
+    ```bash
+    cd plant_shop_app
+    ```
+3.  **Get the dependencies:**
+    ```bash
+    flutter pub get
+    ```
+4.  **Run the app:**
+    ```bash
+    flutter run
+    ```
+
+## 🛠 Built With
+
+*   **Flutter Version** - 3.27.3
+*   **Dart Version** - 3.6.1
+*   **State Management** - `provider` package
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/OsmanMj/plant_shop_app/issues).
